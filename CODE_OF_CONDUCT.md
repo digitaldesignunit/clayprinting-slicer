@@ -28,6 +28,8 @@ To ensure smooth collaboration and a helpful environment for everyone, please fo
 ### Development Files
 
 - Development Grasshopper files are in `grasshopper_development`
+- The main development file contains some 'black magic' Grasshopper scripts that allow you to export scripts as source and UserObject files as well as create release files.
+- Use these scripts with caution and save periodically! The stuff that they do has no undo!
 
 ### Release Action
 

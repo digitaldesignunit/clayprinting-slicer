@@ -14,17 +14,17 @@ class AdditionalFloorInfo(Grasshopper.Kernel.GH_ScriptInstance):
     """
     Author: Max Benjamin Eschenbach
     License: MIT License
-    Version: 250314
+    Version: 260429
     """
     def RunScript(self,
             PrintingGeometryClosed: bool,
             AddFloorToOpenObjects: bool,
-            PrintingGeometryHasLowerBoundary: bool):
+            PrintingGeometryHasLowerCapsurface: bool):
         GATE = 0
         if PrintingGeometryClosed is True and AddFloorToOpenObjects is True:
             GATE = 1
         elif PrintingGeometryClosed is False and AddFloorToOpenObjects is True:
-            if PrintingGeometryHasLowerBoundary is False:
+            if PrintingGeometryHasLowerCapsurface is True:
                 GATE = 2
             else:
                 GATE = 3

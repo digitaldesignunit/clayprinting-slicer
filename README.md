@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.8-blue.svg)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17295032.svg)](https://doi.org/10.5281/zenodo.17295032)
+[![DOI](https://zenodo.org/badge/913200050.svg)](https://doi.org/10.5281/zenodo.17295031)
 
 Open-Source Grasshopper-based slicer, primarily for printing clay on the WASP40100.
 
